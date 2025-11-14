@@ -1,60 +1,63 @@
 Data Access Control Policy
-1. Purpose & Scope  
-1. Purpose  
-This policy establishes a standardized data-access-control framework to safeguard the confidentiality, integrity, and availability of all data assets. It enforces the “least-privilege” principle, prevents unauthorized access, reduces the risk of data leakage, and satisfies applicable legal and regulatory requirements.
+1. Purpose & Scope
+1.1 Purpose
+This policy establishes a standardized framework for data access control to protect the confidentiality, integrity, and availability of organizational data assets. It enforces the principle of least privilege, prevents unauthorized access, mitigates the risk of data breaches, and ensures adherence to applicable legal and regulatory obligations.
+1.2 Scope
+This policy applies to:
+•	Personnel: All full-time and part-time employees, contractors, interns, and third-party service providers.
+•	Systems: All IT assets including servers, databases, network infrastructure, endpoints, cloud platforms, and applications.
+•	Data: All forms of data, whether electronic or physical, regardless of location or format.
+________________________________________
+2. Core Principles
+Access to data shall be governed by the following foundational principles:
+•	Least Privilege: Users shall be granted the minimum access necessary to perform their assigned business functions.
+•	Default Deny: Access requests are denied by default and must be explicitly approved.
+•	Segregation of Duties: High-risk operations shall be divided among multiple users to prevent fraud or error.
+•	Need-to-Know: Access is contingent upon a demonstrable business requirement, in addition to authorized rights.
+________________________________________
+3. Roles and Responsibilities
+•	Data Owner: Typically a department head, responsible for data classification, defining access policies, approving access requests, and conducting periodic reviews.
+•	System Owner/Administrator: Responsible for implementing and enforcing access controls as prescribed by the Data Owner.
+•	Data Security Committee: Maintains this policy, monitors compliance, performs audits, and investigates access-related incidents.
+•	Human Resources: Communicates personnel lifecycle events (hire, transfer, separation) to initiate access provisioning, modification, or revocation.
+•	End Users: Required to adhere to this policy, safeguard their authentication credentials, and promptly report any anomalies or suspected violations.
+________________________________________
+4. Access Control Implementation
+4.1 Identity and Authentication
+•	Each user must be assigned a unique, non-shared account.
+•	A strong password policy is mandatory.
+•	Multi-Factor Authentication (MFA) is strongly recommended for access to sensitive systems or data.
+4.2 Authorization and Permission Management
+•	Role-Based Access Control (RBAC) shall serve as the primary access model.
+•	Access requests must be routed through an established approval process (e.g., ticketing system, signed request forms) and authorized by the Data Owner or their designee.
+4.3 Identity and Access Lifecycle
+•	Onboarding: Access is provisioned based on the employee’s role upon hiring.
+•	Role Change: Access rights must be adjusted promptly to reflect new responsibilities, and obsolete permissions revoked.
+•	Termination: All access must be revoked before or by the employee’s final working day. Human Resources is responsible for initiating this process.
+4.4 Periodic Access Reviews
+•	Data Owners shall conduct access reviews at least biannually (minimum annually) to validate continued business need and adherence to least privilege.
+•	Review documentation must be retained for compliance purposes.
+________________________________________
+5. Data Classification and Handling
+All data must be classified in accordance with the organization's Data Classification and Handling Policy. The level of access control must correspond to the data classification tier:
+•	Public: Minimal access restrictions.
+•	Internal: Restricted to authorized internal personnel.
+•	Confidential: Requires specific authorization and may mandate encryption and enhanced controls.
+•	Highly Confidential: Subject to the most stringent access controls; access is highly restricted, fully logged, and monitored.
+________________________________________
+6. Monitoring, Auditing, and Compliance
+•	Logging: All access attempts (successful and failed), permission changes, and administrative actions must be logged with user ID, timestamp, and event details.
+•	Auditing: The Data Security Committee shall conduct quarterly reviews of access logs to detect unauthorized activity or policy violations.
+•	Compliance: This policy is aligned with regulatory and industry frameworks such as GDPR, PCI DSS, ISO/IEC 27001, and other applicable standards.
+________________________________________
+7. Policy Violations
+Any breach of this policy is considered a serious matter and may result in disciplinary action, including but not limited to:
+•	Formal warning
+•	Suspension or revocation of access rights
+•	Termination of employment
+•	Legal action where applicable under statutory law
+________________________________________
+8. Policy Review and Exceptions
+•	Review: The Data Security Committee shall review this policy at least once per calendar year to ensure relevance, accuracy, and regulatory alignment.
+•	Exceptions: Any deviation must receive prior written approval from the Head of Information Security. All exceptions must be documented, time-limited, and subjected to a formal risk assessment.
 
-2. Scope  
-This policy applies to:  
-	 All personnel: full-time and part-time employees, interns, contractors, and suppliers.  
-	 All systems: servers, databases, network devices, PCs, cloud services, and applications.  
-	 All data: electronic or physical, in any form, wherever stored or transmitted.
-
-2. Core Principles  
-All data-access management must follow these principles:  
-	 Least Privilege: users receive only the minimum access required to perform legitimate business tasks.  
-	 Default Deny: every access request is denied unless explicitly approved.  
-	 Segregation of Duties: for sensitive or high-risk processes, no single user can complete an action that could lead to fraud or error.  
-	 Need-to-Know: possession of access rights is insufficient; users must also have a valid business reason to access the data.
-
-3. Roles & Responsibilities  
-	 Data Owner (normally the business-department head): classifies data, defines access rules, approves permission requests, and periodically reviews access rights.  
-	 System Owner / Administrator: implements, maintains, and enforces the access-control rules defined by the Data Owner.  
-	 Data Security Committee: drafts and maintains this policy, oversees compliance, conducts security audits, and investigates incidents.  
-	 Human Resources: promptly notifies the organization of employee hire, transfer, or separation to trigger provisioning, modification, or revocation of rights.  
-	 End User: complies with this policy, protects personal account credentials, and immediately reports any suspicious activity or violation.
-
-4. Access-Control Implementation  
-4.1 Identity & Authentication  
-	 Every user must have a unique personal account; shared accounts are strictly prohibited.  
-	 Strong password policy is mandatory; multi-factor authentication (MFA) is strongly encouraged, especially for sensitive data or systems.
-
-4.2 Authorization & Permission Management  
-	 Role-Based Access Control (RBAC) is the primary model; permissions are granted according to predefined job roles.  
-	 All permission requests must follow a formal approval workflow (ticket system, approval form) and be approved by the Data Owner or delegate.
-
-4.3 Identity & Access Lifecycle  
-	 Hire: provision rights based on the new employee’s role.  
-	 Transfer: adjust rights to the new role and revoke obsolete permissions.  
-	 Termination: revoke all access rights completely and immediately before the employee’s last working day; HR triggers this process.
-
-4.4 Periodic Access Review  
-	 Data Owners must review access lists for their data at least once every six months (minimum annually) to ensure continued business need and least-privilege compliance. Review records must be retained.
-
-5. Data Classification & Handling  
-All data must be classified per the Data Classification & Handling Policy. Access-control strictness must match the classification level:  
-	 Public: minimal controls.  
-	 Internal: accessible only to internal personnel.  
-	 Confidential: additional authorization required; enhanced protections such as encryption.  
-	 Highly Confidential: strictest controls, full access logging, limited to a very small set of authorized individuals.
-
-6. Monitoring, Auditing & Compliance  
-	 Logging: all successful and failed attempts to access critical data, permission changes, and administrative actions must be logged. Logs must include user ID, timestamp, data/system accessed, and action performed.  
-	 Auditing: the Data Security Committee shall analyse access logs quarterly to detect anomalies, violations, and unauthorized activity.  
-	 Compliance: this policy is designed to meet requirements such as GDPR, PCI DSS, ISO 27001, and other applicable standards.
-
-7. Violation Handling  
-Any violation of this policy is deemed a serious incident and may result in disciplinary action up to and including warning, suspension of access rights, termination of employment, and legal prosecution where required by law.
-
-8. Policy Review & Exceptions  
-	 Review: the Data Security Committee shall review this policy at least annually to ensure continued effectiveness and compliance.  
-	 Exceptions: any deviation for special business needs requires prior written approval from the Head of Information Security. Exceptions must be time-bound, documented, and subjected to a subsequent risk assessment.
